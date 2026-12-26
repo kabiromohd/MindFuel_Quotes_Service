@@ -18,7 +18,7 @@ As the engineer in charge, I have been given the job to containerize the applica
 ## Design a multi-container application that includes:
 
 - Python application container
-- A PostgreSQL (or MySQL) database container
+- A PostgreSQL database container
 
 ### Requirements:
 
@@ -66,7 +66,7 @@ task-2
 │   ├── cron_log.txt
 │   └── email_service.log
 ├── requirements.txt
-└── task_2_docs.md
+└── README.md
 ```
 
 ## Clone the Project:
