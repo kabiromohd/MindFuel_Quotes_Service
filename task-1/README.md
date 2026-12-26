@@ -15,7 +15,7 @@ MindFuel has now decided to fully containerize their system using Docker, so it 
 
 As the engineer in charge, I have been given the job to containerize the application and run it using production-like containers.
 
-# Building the Docker image
+### Building the Docker image
 If you choose to rebuild the image yourself here are the instructions:
 
 run the following commands:
@@ -56,7 +56,9 @@ docker pull kabiromohd/data_science:quote-delivery
 Rename the ```.env_test``` to ```.env``` and populate the relevant secrets
 
 ### Create the duckdb database for the users
-Open ```scripts/database_setup.py``` and populate valid users details, names and save. Run below command to setup a duckdb database:
+Open ```scripts/database_setup.py``` and populate valid users details, names and save. 
+
+Run below command to setup a duckdb database:
 
 ```
 python ~/scripts/database_setup.py
